@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>ORAMON</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- CSS EKSTERNAL -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- efek latar -->
+    <img id="bgPokemon" alt="bg">
+    <div id="auraSecondary"></div>
+    <div id="aura"></div>
+    <div class="glitch-panel" id="glitchRGB"></div>
+    <div class="glitch-panel" id="glitchScanlines"></div>
+    <canvas id="particles"></canvas>
+    <div class="sparkle-overlay"></div>
+
+    <!-- MAIN VIEW -->
+    <div class="main-view">
+        <div class="card-container" id="card">
+            <div class="card" id="cardBox">
+                <div class="tier" id="tierText">???</div>
+                <img id="pokemonImg" class="monster-img" src="" alt="pokemon">
+                <div class="name" id="pokemonName">LOADING</div>
+            </div>
+        </div>
+
+        <div class="button-panel">
+            <button id="inventoryBtn"><i class="fas fa-cube"></i> KOLEKSI</button>
+            <button id="spinBtn"><i class="fas fa-dice-d6"></i> PUTAR</button>
+            <button id="autoSpinBtn"><i class="fas fa-bolt"></i> AUTO</button>
+            <button id="infoBtn"><i class="fas fa-circle-info"></i> INFO</button>
+        </div>
+    </div>
+
+    <!-- INVENTORY PAGE -->
+    <div id="inventoryPage" class="inventory-page">
+        <div class="inventory-header">
+            <h1><i class="fas fa-chess-queen"></i> POKEDEX MASTER</h1>
+            <div class="close-inventory" id="closeInventory"><i class="fas fa-circle-xmark"></i></div>
+        </div>
+        <div id="inventoryCategories" class="inventory-categories"></div>
+    </div>
+
+    <!-- INFO PAGE -->
+    <div id="infoPage" class="info-page">
+        <div class="info-header">
+            <h1><i class="fas fa-chart-simple"></i> HUNT INFO</h1>
+            <div class="close-info" id="closeInfo"><i class="fas fa-circle-xmark"></i></div>
+        </div>
+
+        <!-- search custom pokemon -->
+        <div class="search-box">
+            <input type="text" id="pokemonSearch" placeholder="Cari Pokemon (misal: pikachu)">
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+        </div>
+        <div id="searchResult" class="search-result hidden">
+            <img id="searchImg" src="" alt="">
+            <div class="info-text" id="searchText"></div>
+        </div>
+
+        <!-- tier chance list -->
+        <div id="chanceList" class="chance-list"></div>
+    </div>
+
+    <!-- JS EKSTERNAL -->
+    <script src="script.js"></script>
+</body>
+</html>
